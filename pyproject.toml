@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "github-pr-review-cycles"
+version = "1.0.0"
+description = "Analyze GitHub Pull Request review cycles"
+readme = "README.md"
+authors = [
+    {name = "GitHub PR Review Cycles Contributors"}
+]
+license = {text = "Apache-2.0"}
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Software Development :: Version Control :: Git",
+]
+keywords = ["github", "pull-request", "code-review", "metrics", "analytics"]
+requires-python = ">=3.7"
+
+[project.urls]
+Homepage = "https://github.com/EdDev/github-pr-review-cycles"
+"Bug Tracker" = "https://github.com/EdDev/github-pr-review-cycles/issues"
+"Source Code" = "https://github.com/EdDev/github-pr-review-cycles"
+
+[project.scripts]
+pr-review-cycles = "pr_review_cycles:main"
+
+[tool.black]
+line-length = 120
+target-version = ['py37', 'py38', 'py39', 'py310', 'py311']
+
+[tool.isort]
+profile = "black"
+line_length = 120
+
+[tool.mypy]
+python_version = "3.7"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
